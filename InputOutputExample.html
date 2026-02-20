@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> popups</title>
+    </head>
+    <body>
+        <h2>Simple Example for popups</h2>
+        <script>
+            alert("welcome dear students:")
+            let name = prompt("Enter your name")
+            console.log(name)
+            let confirmRegister = confirm("Do You Want to Register?")
+            
+            if(confirmRegister){
+                alert("Register success")
+                console.log("User Name:", name);
+            }
+            else{
+                alert("Registration Failed")
+                console.log(name, "Try again later ")
+            }
+        </script>
+    </body>
+</html>
